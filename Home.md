@@ -94,7 +94,7 @@ Una opción "anónima" está también disponible, por la cual cualquier persona 
 
 * **Juegos:** La mayoría de aplicaciones encontradas en Facebook **se relacionan con juegos de rol, juegos parecidos al Trivial Pursuit** (por ejemplo geografía), **o pruebas de habilidades** (digitación, memoria). Entre los más célebres se encuentran los juegos de _Playfish_, como _Pet society_, los juegos de _Zynga_ como  _FarmVille44_ ​ y _CityVille_ además los juegos de Digital Chocolate como _Tower Bloxx_.
 
-##### Edad mínima para ser usuarios registrados en Facebook
+#### Edad mínima para ser usuarios registrados en Facebook
 Facebook **requiere que los usuarios tengan una edad mínima de 13 años para crear una cuenta** (en algunas jurisdicciones, el límite de edad puede ser superior). La creación de una cuenta con información falsa constituye una infracción de las Condiciones de Facebook. **Eso incluye las cuentas registradas en nombre de un menor de 13 años**. Si un usuario tiene menos de 13 años y está registrado como usuario de Facebook, su cuenta de Facebook le será suspendida definitivamente por violar las normas comunitarias y condiciones de Facebook.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Facebook_users_by_age.PNG" width="300" height="260"> 
