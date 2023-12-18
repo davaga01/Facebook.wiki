@@ -7,8 +7,9 @@ De octubre de 2023, Facebook se ubicó como el **tercer sitio web más visitado 
 Se puede acceder a Facebook desde dispositivos **con conexión a Internet**, como **ordenadores personales** , **tabletas** y **smartphones**. Después de registrarse, los usuarios pueden crear un perfil que revele información sobre ellos mismos. Pueden publicar texto, fotos y multimedia que se comparten con cualquier otro usuario que haya aceptado ser su "amigo" o, con diferentes , unirse a grupos de interés y recibir notificaciones sobre las actividades de sus amigos de Facebook y las páginas que siguen. 
 
 ## Historia
----
 #### Inicios
+---
+
 **Mark Zuckerberg creó Facebook durante su periodo de estudiante de la Universidad de Harvard**, pero abandonó las clases cuando esta red social comenzó a adquirir popularidad. En 2003, lanzó en la universidad un sitio web llamado **Facemash** disponible solo por algunas horas (atrajo a 450 usuarios, movilizando 22.000 fotos) y por este suceso fue llevado ante los directivos de la Universidad, quienes **culparon a Mark Zuckerberg por haber sustraído datos e imágenes del sistema informático de la institución, por lo que le suspendieron de asistir a las clases**. El año siguiente dejó la universidad para crear Facebook.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Mark_Zuckerberg_F8_2019_Keynote_%2832830578717%29_%28cropped%29.jpg/1200px-Mark_Zuckerberg_F8_2019_Keynote_%2832830578717%29_%28cropped%29.jpg" width="300" height="300"> 
@@ -27,7 +28,6 @@ En algún momento de 2004, Sean Parker, creador de Napster, supo de la existenci
 #### Expansión
 ---
 
-
 Facebook comenzó a permitir que los estudiantes universitarios agregasen a estudiantes cuyas escuelas no estaban incluidas en el sitio debido a las peticiones de los usuarios. **En marzo de 2006, BusinessWeek divulgó que se estaba negociando una adquisición potencial del sitio. Facebook declinó una oferta de 1000 millones de dólares**.
 
 **En mayo de 2006, la red de Facebook se extendió con éxito en la India**, con apoyo de institutos de tecnología de aquel país. En junio de 2006, **hubo un acuerdo con iTunes Store para que conociera los gustos musicales de los usuarios y ofrecer así un enlace de descarga en su propio sitio**. En agosto de 2006, Facebook **agregó universidades en Alemania e Israel a su red**. También introdujo la importación de **blogs de Xanga**, **LiveJournal** o **Blogger**.
@@ -45,6 +45,8 @@ En julio de 2009 Mark Zuckerberg hizo público que Facebook había alcanzado los
 
 
 #### Interrupción del servicio global del 4 de octubre de 2021
+---
+
 El 4 de octubre de 2021, **Facebook tuvo su peor interrupción desde 2008**. **La interrupción tuvo alcance global y eliminó todas las propiedades de Facebook, incluidas Instagram y WhatsApp, desde las 15:39 UTC hasta las 22:05 UTC, y afectó a unos a tres mil millones de usuarios.19​20​21**​ Los expertos en seguridad identificaron el problema como una retirada BGP de todas las rutas IP a sus servidores de nombres de dominio (DNS), que en aquel momento eran todos auto-hospedados.22​23​ La interrupción también afectó a todos los sistemas de comunicaciones internos utilizados por los empleados de Facebook, lo que interrumpió los esfuerzos de restauración
 
 ###### Meta Verified
